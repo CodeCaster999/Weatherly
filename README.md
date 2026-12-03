@@ -2,7 +2,7 @@
 
 ## Overview
 
-Weatherly is a Python application that retrieves and displays real-time weather data for a user-specified location using an external weather API. Originally based on a tutorial by Bro Code, the application serves as a foundation for further development and customization.
+Weatherly is a Python desktop app that fetches and displays current weather for a location you enter. I built it by following Bro Code’s tutorial and added my own dark mode and further custom features.
 
 ## Features
 
